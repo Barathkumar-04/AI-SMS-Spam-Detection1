@@ -114,3 +114,9 @@ AI and Machine Learning Project
 
 ## License
 This project is intended for educational and portfolio purposes.
+
+## 🚀 Live Demo
+
+Try the application here:
+
+[AI SMS Spam Detection Live App]([YOUR_STREAMLIT_APP_URL](https://ai-sms-spam-detection-barath.streamlit.app/))
