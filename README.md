@@ -120,3 +120,11 @@ This project is intended for educational and portfolio purposes.
 Try the application here:
 
 [AI SMS Spam Detection Live App]([YOUR_STREAMLIT_APP_URL](https://ai-sms-spam-detection-barath.streamlit.app/))
+
+## Application Screenshots
+
+### Spam Detection
+![Spam Detection](images/"C:\Users\USER\OneDrive\Documents\nlp-sentiment-analysis\venv\images\spam message .png")
+
+### Legitimate Message Detection
+![Legitimate Detection](images/"C:\Users\USER\OneDrive\Documents\nlp-sentiment-analysis\venv\images\legitimate message .png")
